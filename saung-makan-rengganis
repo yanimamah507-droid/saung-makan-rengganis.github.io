@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Saung Makan Rengganis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .rating {
+            color: #f0c040;
+            font-weight: bold;
+        }
+        .status {
+            color: red;
+            font-weight: bold;
+        }
+        button {
+            background-color: #3b82f6;
+            border: none;
+            color: white;
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #2563eb;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #ddd;
+        }
+        img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .images {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .images img {
+            width: 48%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .address, .hours {
+            margin: 10px 0;
+        }
+        footer {
+            text-align: center;
+            color: #777;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Saung Makan Rengganis</h1>
+            <div class="rating">⭐ 4,6 (13 ulasan)</div>
+            <div class="status">Status: Tutup, buka pukul 08.00</div>
+        </header>
+        <div class="buttons">
+            <button onclick="alert('Fungsi Rute sementara belum diaktifkan')">Rute</button>
+            <button onclick="alert('Fungsi Mulai sementara belum diaktifkan')">Mulai</button>
+            <button onclick="alert('Fungsi Telepon sementara belum diaktifkan')">Telepon</button>
+            <button onclick="alert('Fungsi Simpan sementara belum diaktifkan')">Simpan</button>
+        </div>
+        <div class="images">
+            <img src="https://i.imgur.com/0Co36br.jpg" alt="Foto depan Rumah Makan New Rengganis" />
+            <img src="https://i.imgur.com/JUGl7uc.jpg" alt="Makanan khas Saung Makan Rengganis" />
+        </div>
+        <div class="images">
+            <img src="https://i.imgur.com/uT7vBk7.jpg" alt="Interior Saung Makan Rengganis" />
+            <img src="https://i.imgur.com/GD1wQIA.jpg" alt="
